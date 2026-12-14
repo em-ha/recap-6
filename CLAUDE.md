@@ -12,6 +12,8 @@ React 19, TypeScript (strict), Vite, React Router 8, SWR, Vitest with Testing Li
 npm i              # install dependencies
 npm run dev        # dev server on http://localhost:3000
 npm run check      # type check
+npm run format     # format all files with Prettier
+npm run format:check   # report unformatted files
 npm run build      # production build (does not type check)
 npm run serve      # preview the production build
 npm run test:run   # all tests once
