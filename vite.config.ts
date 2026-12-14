@@ -14,5 +14,8 @@ export default defineConfig({
     setupFiles: "./src/setupTests.ts",
     // the starter has no tests yet
     passWithNoTests: true,
+    coverage: {
+      reporter: ["text", "lcov"],
+    },
   },
 });
