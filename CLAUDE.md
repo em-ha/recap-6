@@ -12,6 +12,7 @@ React 19, TypeScript (strict), Vite, React Router 8, SWR, Vitest with Testing Li
 npm i              # install dependencies
 npm run dev        # dev server on http://localhost:3000
 npm run check      # type check
+npm run lint       # ESLint
 npm run format     # format all files with Prettier
 npm run format:check   # report unformatted files
 npm run build      # production build (does not type check)
@@ -22,8 +23,6 @@ npm run coverage   # tests with coverage, lcov report in coverage/
 npx vitest run <file>           # one test file
 npx vitest run -t "<name>"      # tests matching a name
 ```
-
-There is no lint script.
 
 ## Conventions
 

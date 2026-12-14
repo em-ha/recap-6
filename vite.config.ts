@@ -15,6 +15,7 @@ export default defineConfig({
     // the starter has no tests yet
     passWithNoTests: true,
     coverage: {
+      include: ["src/**/*.{ts,tsx}"],
       reporter: ["text", "lcov"],
     },
   },
